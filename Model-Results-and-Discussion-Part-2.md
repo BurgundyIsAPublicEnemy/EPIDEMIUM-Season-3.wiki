@@ -18,7 +18,14 @@ The original is as such:
 
 ![](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/images/cam-new-original.png)
 
-The model captures cellular structures much cleaner than before! With additional training, it could do a much better job and potentially, be useful. 
+The model captures mainly stroma with less ResNet artefacts hanging around! With additional training, it could do a much better job and potentially, be useful.  
+
+## Future prospects and why this is important 
+Ideally, with more advancements, we should focus on finding inflammatory cell population(s) in tumour regions. As The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments [1] suggests, intratumoral infiltration by regulatory TLs is correlated with a good prognosis
+
+![](https://pubmed.ncbi.nlm.nih.gov/32124416/#&gid=article-figures&pid=fig-4-uid-3)
 
 ## Score against Dataiku Macro
 6.00
+
+[1] Outh-Gauer S, Morini A, Tartour E, Lépine C, Jung AC, Badoual C. The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments. Head Neck Pathol. 2020 Jun;14(2):330-340. doi: 10.1007/s12105-020-01147-x. Epub 2020 Mar 2. PMID: 32124416; PMCID: PMC7235119.
