@@ -1,3 +1,5 @@
+ORLIAn was focused on much more than just model development, having expertise in the team take and analyse the images. In this section, we discuss some of our medical insights
+
 Pathological data from patient biopsies was anonymised and provided to fuel the ORL IA challenge. Both tabular epidemiological and histological image data were provided via the Dataiku server and used for model training.
 
 Our main aim was to identify factors which affect Overall Survival of patients, whose cancer cases are due to Human Papillomavirus (which is spread as a sexually transmitted disease, against which a vaccine is already available). Virus infection causes cells to proliferate, forming tumors. Evolution of the cancers leading to mortality is linked to the ways in which the immune system battles against this tumor cell proliferation, with lymphocytes and inflammatory cell populations interacting in the tumor microenvironment.
