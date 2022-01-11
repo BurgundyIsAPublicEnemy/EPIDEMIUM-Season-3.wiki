@@ -12,19 +12,20 @@ The model performs a little worse than the original but it still performs much b
 ## Visualising decision making
 
 Now the model isn't exploiting the dates to make guesses, it produces much better visualisations 
-![](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/images/cam-new.png)
 
-The original is as such:
+![](https://github.com/BurgundyIsAPublicEnemy/EPIDEMIUM-Season-3/blob/main/images/Screenshot%202022-01-11%20at%2018.42.41.png)
 
-![](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/images/cam-new-original.png)
+This progression can be seen from it's original ResNet-18 architecture. Deciding to use 10Percent as a baseline provided the model with the initial capabilities to detect cellular structure and training it further made it better at understanding our data. In this image, the model picks mainly stroma.
 
-The model captures mainly stroma with less ResNet artefacts hanging around! With additional training, it could do a much better job and potentially, be useful.  
+# Conclusion
 
-## Future prospects and why this is important 
+The progression is clear: our novelty of using a specialised pre-training model which was trained with different types of histological images does make the difference in our visualisations. 
+
+We provide a link to all our visualisations, divided into images where OS which are high and those which are low. We invite people to check it out and study it.
+
+## Future prospects
 
 Ideally, with more advancements, we should focus on finding inflammatory cell population(s) in tumour regions. As The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments [1] suggests, intratumoral infiltration by regulatory TLs is correlated with a good prognosis.
-
-We show that through the novelty of using a pre-trained model trained on different histological data compared to using something like ResNet or Intervention can detect features better.
 
 ![](https://pubmed.ncbi.nlm.nih.gov/32124416/#&gid=article-figures&pid=fig-4-uid-3)
 
