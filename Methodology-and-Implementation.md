@@ -1,0 +1,46 @@
+The project utilises techniques from different areas such as computer vision and artificial intelligence, specifically adapting and evolving research around cancer.
+
+## Frameworks and Programming language
+Python3 will be used as the main programming language and both TensorFlow and PyTorch have been considered for this project. Programming was done using Google Cloud Compute via Google Colab and data was stored an shared on Google Drive 
+
+## Data Source
+In order to train the AI, data was taken from the challenge's Dataiku repository. Data was moved to Google Cloud as it allowed easy transfer between Colab Notebooks. Pre-trained models which were trained on other histological cell data were downloaded from GitHub where possible and imported. 
+
+## Evaluation Function
+The project's final evaluation is done in MAPE but during training, the model will evaluate using L1 loss. This is because of the penalties applied due to a over-forcast in MAPE.
+
+Our target is the datasets OS feature
+
+## Model Pre-Training 
+
+For the full model training, we opt to use a pre-trained model based on ResNet-18 called 10Percent [2] for feature extraction 
+This was done to give an extra boost given the data size and early visualizations showed that it was able to interpret cell structures right from the get go.
+
+## Training 
+
+Data is split into files depending on segmentation from their original .TIF files
+
+Training was done using K-Fold using all layers together with 5 total folds. 
+
+Early stopping and best model saving was used.
+
+# Implementation 
+Our implementation of the work describe can be found [here](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/Run_Model_ipynb.ipynb)
+
+Our model architecture can be summed up in this image
+
+![](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/images/ModelArch.png)
+
+## Explainability
+One issue with ResNet is that they can be considered 'black boxes.' With this in mind, we aim to explain our model's results through the methods described in the paper: Interpretable Explanations of Black Boxes by Meaningful Perturbation [1]
+
+We use techniques such as GRADCAM and Perbutations to visualise model decisions through it's network
+
+[1] Fong, R.C. and Vedaldi, A., 2017. Interpretable explanations of black boxes by meaningful perturbation. In Proceedings of the IEEE international conference on computer vision (pp. 3429-3437).
+
+[2] @article{SelfSupervisedHisto,
+  title={Self supervised contrastive learning for digital histopathology},
+  author={Ciga Ozan, Xu Tony, Martel Anne},
+  journal={arXiv preprint arXiv:2011.13971},
+  year={2020}
+}
