@@ -21,7 +21,10 @@ The original is as such:
 The model captures mainly stroma with less ResNet artefacts hanging around! With additional training, it could do a much better job and potentially, be useful.  
 
 ## Future prospects and why this is important 
-Ideally, with more advancements, we should focus on finding inflammatory cell population(s) in tumour regions. As The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments [1] suggests, intratumoral infiltration by regulatory TLs is correlated with a good prognosis
+
+Ideally, with more advancements, we should focus on finding inflammatory cell population(s) in tumour regions. As The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments [1] suggests, intratumoral infiltration by regulatory TLs is correlated with a good prognosis.
+
+We show that through the novelty of using a pre-trained model trained on different histological data compared to using something like ResNet or Intervention can detect features better.
 
 ![](https://pubmed.ncbi.nlm.nih.gov/32124416/#&gid=article-figures&pid=fig-4-uid-3)
 
