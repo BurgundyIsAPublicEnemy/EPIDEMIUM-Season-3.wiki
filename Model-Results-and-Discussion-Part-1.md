@@ -4,6 +4,7 @@
 We believe the model pretty much exploited the dates in the metadata order optimise on OS instead of using the images. In order to get it to learn off the images, we had to purposely remove these features, resulting in a weaker model but a model which can be better explained.
 
 Part 1 talks about using all data available and building the best model we could.
+
 Part 2 talks about putting together a model which better suited the medical side of the project.
 
 # Performance comparison against other ResNet, 10Percent and model built from scratch
