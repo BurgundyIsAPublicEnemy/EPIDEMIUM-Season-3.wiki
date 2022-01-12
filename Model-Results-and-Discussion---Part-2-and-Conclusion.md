@@ -2,7 +2,7 @@
 We believe the model pretty much exploited the dates in the metadata order optimise on OS instead of using the images. In order to get it to learn off the images, we had to purposely remove these features, resulting in a weaker model but a model which can be better explained.
 
 Part 1 talks about using all data available and building the best model we could.
-Part 2 talks about putting together a model which better suited the medical side of the project.
+**Part 2 talks about putting together a model which better suited the medical side of the project.**
 
 # New model performance VS Original ResNet
 ![](https://github.com/BurgundyIsAPublicEnemy/ORLIAn/blob/main/images/new_performance.png)
@@ -31,6 +31,8 @@ Output: 69
 The progression is clear: our novelty of using a specialised pre-training model which was trained with different types of histological images does make the difference in our visualisations. 
 
 We provide a link to all our visualisations, divided into images where OS which are high and those which are low. We invite people to check it out and study it.
+
+https://drive.google.com/drive/folders/1CcIYwe3e7InzhtkGPYmHVUgM0BFMA6rB?usp=sharing
 
 ## Future prospects
 
