@@ -17,7 +17,7 @@ Now the model isn't exploiting the dates to make guesses, it produces much bette
 
 This progression can be seen from it's original ResNet-18 architecture. Deciding to use 10Percent as a baseline provided the model with the initial capabilities to detect cellular structure and training it further made it better at understanding our data. In this image, the model picks mainly stroma.
 
-## Sample output
+## Sample input and prediction
 | id     | usage | image\_file                                   | image\_rename                                                              | current\_directory                         | layer                  | img\_type | OMS | sexe (0=F 1=M) | DDN | Date biopsie | Age au diag | Deces Code | Code recidive | localisation | RNAscope | T | N | M | Tabac | Alcool | Data             | id\_encoding | image\_rename\_encoding |
 | ------ | ----- | --------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------ | ---------------------- | --------- | --- | -------------- | --- | ------------ | ----------- | ---------- | ------------- | ------------ | -------- | - | - | - | ----- | ------ | ---------------- | ------------ | ----------------------- |
 | b4fddb | train | b4fddb\_\[11984,37261\]\_composite\_image.jpg | raw\_Cellule inflamatoire 4\_b4fddb\_\[11984,37261\]\_composite\_image.jpg | /content/drive/MyDrive/Kaggle/ORLIA/Train/ | Cellule inflamatoire 4 | raw       | 1   | 1              | 82  | 7            | 75          | 0          | 0             | 0            | 1        | 2 |   | 0 | 0     | 1      | Image + clinical | 37           | 714                     |
