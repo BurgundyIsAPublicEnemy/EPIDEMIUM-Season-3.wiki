@@ -26,7 +26,7 @@ For the full model training, we opt to use a pre-trained model based on the ResN
 
 Data on the Dataiku is split into files depending on layers from their original .TIF files
 
-Training was done using K-Fold using all layers together with 5 total folds, using all raw images as they are. We did this streamline development and allow the model to make it's own decisions.
+Training was done using K-Fold using all layers together with 5 total folds, using all raw images and using all layers as they are. We did this streamline development and allow the model to make it's own decisions.
 
 Early stopping and best model saving was used.
 
