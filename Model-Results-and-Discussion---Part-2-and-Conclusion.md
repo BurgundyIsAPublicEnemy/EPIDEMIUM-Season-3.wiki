@@ -41,6 +41,6 @@ Ideally, with more advancements, we should focus on finding inflammatory cell po
 ![](https://pubmed.ncbi.nlm.nih.gov/32124416/#&gid=article-figures&pid=fig-4-uid-3)
 
 ## Score against Dataiku Macro
-6.00
+5.766
 
 [1] Outh-Gauer S, Morini A, Tartour E, Lépine C, Jung AC, Badoual C. The Microenvironment of Head and Neck Cancers: Papillomavirus Involvement and Potential Impact of Immunomodulatory Treatments. Head Neck Pathol. 2020 Jun;14(2):330-340. doi: 10.1007/s12105-020-01147-x. Epub 2020 Mar 2. PMID: 32124416; PMCID: PMC7235119.
