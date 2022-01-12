@@ -13,8 +13,14 @@ Our target is the datasets OS feature
 
 ## Model Pre-Training 
 
-For the full model training, we opt to use a pre-trained model based on ResNet-18 called 10Percent [2] for feature extraction 
-This was done to give an extra boost given the small data size and early visualizations showed that it was able to interpret cell structures right from the get go as it was trained on other types of histological data.
+We opt to not use models purely trained on ImageNet such as ResNet or Intervention because ImageNet, while large, isn't trained on any histological images. 
+
+Sample of ImageNet
+![](https://production-media.paperswithcode.com/datasets/ImageNet-0000000008-f2e87edd_Y0fT5zg.jpg)
+
+This could make it difficult to detect important features in our images. 
+
+For the full model training, we opt to use a pre-trained model based on the ResNet-18 architecture called 10Percent [2] for feature extraction. TenPercent was trained using histological data such as breast and throat tissue. This was done to give an extra boost given the small data size and early visualizations showed that it was able to interpret cell structures right from the get go as it was trained on other types of histological data. 
 
 ## Training 
 
