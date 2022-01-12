@@ -26,6 +26,6 @@ Here you can see the [overlay of all tiff images from one patient's sections](ht
 The [segmented image](https://drive.google.com/file/d/1kvWWBE04EdwHV4hFRdAyTc-SRpjCw5Ob/view?usp=sharing) has tumor cells in red and stroma in green.
 
 
-While we are hoping for a response from lead scientists of the challenge, it seems likely that (combinations of?) certain inflammatory cell populations in the tumor microenvironment can be protective (and thus increase survival times) or, in contrast, risk factors (that decrease survival) of patients. 
+While we are glad for a response from lead scientists of the challenge, confirming the tiff ID's as listed above, it seems likely that (combinations of?) certain inflammatory cell populations in the tumor microenvironment can be protective (and thus increase survival times) or, in contrast, risk factors (that decrease survival) of patients. 
 
 
