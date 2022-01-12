@@ -28,7 +28,7 @@ The [segmented image](https://drive.google.com/file/d/1kvWWBE04EdwHV4hFRdAyTc-SR
 
 While we are glad for a response from lead scientists of the challenge, confirming the tiff ID's as listed above, it seems likely that  certain markers stained are not inflammatory cell populations actually*, although certain (combinations of?) of these inflammatory cells in the tumor microenvironment can be protective (and thus increase survival times) or, in contrast, risk factors (that decrease survival) of patients. 
 
-* i.e. PD1 and its ligand could be respectively, 'infl5' and 'infl4' 'cells' or perhaps vice versa - certainly not all stains highlight obvious cells with nuclei...
+'* i.e. PD1 and its ligand could be respectively, 'infl5' and 'infl4' 'cells' or perhaps vice versa - certainly not all stains highlight obvious cells with nuclei...
 
 The [overlays are gorgeous](https://drive.google.com/drive/folders/1VODjb84yAEqTUx5kVjMZJaPJW2j7L214), but some artifacts are evident (potential chatter and gaps even in sections, not just large blood vessels that are sometimes problematic.  Possibly, the AI should see past all this?  
 
