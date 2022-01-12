@@ -14,13 +14,13 @@ Our target is the datasets OS feature
 ## Model Pre-Training 
 
 For the full model training, we opt to use a pre-trained model based on ResNet-18 called 10Percent [2] for feature extraction 
-This was done to give an extra boost given the data size and early visualizations showed that it was able to interpret cell structures right from the get go.
+This was done to give an extra boost given the small data size and early visualizations showed that it was able to interpret cell structures right from the get go as it was trained on other types of histological data.
 
 ## Training 
 
-Data is split into files depending on segmentation from their original .TIF files
+Data on the Dataiku is split into files depending on layers from their original .TIF files
 
-Training was done using K-Fold using all layers together with 5 total folds. 
+Training was done using K-Fold using all layers together with 5 total folds, using all raw images as they are. We did this streamline development and allow the model to make it's own decisions.
 
 Early stopping and best model saving was used.
 
