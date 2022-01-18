@@ -22,13 +22,14 @@ To note (from Outh-Gauer et al, 2021): PD-1 is often viewed as an “exhaustion 
 Intriguingly, anti-PD1 blockers have already been shown to improve patient survival in Head and Neck Squamous Cell Carcinomas, and are an FDA authorized treatment.<br>
 
  
-Here you can see the [overlay of all tiff images from one patient's sections](https://drive.google.com/file/d/1eQfYY5l7_aKAhd8WVvTZlOmlxE18NocD/view?usp=sharing). 
+Here you can see the [overlay of all fluorescent tiff images from a 'long OS' patient's sections](https://drive.google.com/file/d/1Ql6_azOJxrH62mPIZavNEE6K-iFZO9Yc/view?usp=sharing).
 The [segmented image](https://drive.google.com/file/d/1kvWWBE04EdwHV4hFRdAyTc-SRpjCw5Ob/view?usp=sharing) has tumor cells in red and stroma in green.
 
 
 While we are glad for a response from lead scientists of the challenge, confirming the tiff stack marker ID's as listed above, it seems likely that certain markers stained are not inflammatory cell populations actually*, although certain (combinations of?) of these inflammatory cells in the tumor microenvironment can be protective (and thus increase survival times) or, in contrast, risk factors (that decrease survival) of patients. 
 
-* i.e. PD1 and its ligand could be respectively, 'infl5' and 'infl6' 'cells' - certainly not all stains highlight obvious cells with nuclei... for this reason we started just calling them markers (M1, M2)
+* https://link.springer.com/article/10.1007/s12105-020-01147-x 
+i.e. PD1 and its ligand could be respectively, 'infl5' and 'infl6' 'cells' - certainly not all stains highlight obvious cells with nuclei... for this reason we started just calling them markers (M1, M2)
 
 The [overlays are gorgeous](https://drive.google.com/drive/folders/1VODjb84yAEqTUx5kVjMZJaPJW2j7L214), but some artifacts are evident (potential chatter and gaps even in sections, in addition to large blood vessels lighting up with M6) that are sometimes problematic.  Possibly, the AI could learn see past all this?  
 
