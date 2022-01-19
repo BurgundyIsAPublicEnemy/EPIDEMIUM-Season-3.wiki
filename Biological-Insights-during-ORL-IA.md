@@ -28,7 +28,7 @@ The [segmented image](https://drive.google.com/file/d/1kvWWBE04EdwHV4hFRdAyTc-SR
 
 While we are glad for a response from lead scientists of the challenge, confirming the tiff stack marker ID's as listed above, it seems likely that certain markers stained are not inflammatory cell populations actually*, although certain (combinations of?) of these inflammatory cells in the tumor microenvironment can be protective (and thus increase survival times) or, in contrast, risk factors (that decrease survival) of patients. 
 
-[Ref1](https://link.springer.com/article/10.1007/s12105-020-01147-x)
+[Ref1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7235119/)
 i.e. PD-1 and its ligand could be respectively, 'infl5' and 'infl6' 'cells' - certainly not all stains highlight obvious cells with nuclei... For this reason, we started just calling them markers (M1, M2...).
 
 The [overlays are gorgeous](https://drive.google.com/drive/folders/1VODjb84yAEqTUx5kVjMZJaPJW2j7L214) and these data in photoshop are interesting, but some artifacts are evident (in particular, potential large blood vessels lighting up strongly with M6, which may confuse the model).  Possibly, this could confuse models, but maybe the AI could learn see past all this?  
